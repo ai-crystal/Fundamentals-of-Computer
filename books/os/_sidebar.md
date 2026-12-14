@@ -26,4 +26,4 @@
 - **附录**
   - [术语中英对照](/books/os/appendix/glossary.md)
 
-- [下载 PDF](https://ai-crystal.github.io/Computer-Basics/output/v3-os.pdf ':ignore')
+- [下载 PDF](https://ai-crystal.github.io/Fundamentals-of-Computer/output/v3-os.pdf ':ignore')

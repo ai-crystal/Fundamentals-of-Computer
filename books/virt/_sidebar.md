@@ -25,4 +25,4 @@
 - **附录**
   - [术语中英对照](/books/virt/appendix/glossary.md)
 
-- [下载 PDF](https://ai-crystal.github.io/Computer-Basics/output/v4-virt.pdf ':ignore')
+- [下载 PDF](https://ai-crystal.github.io/Fundamentals-of-Computer/output/v4-virt.pdf ':ignore')

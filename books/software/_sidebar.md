@@ -24,4 +24,4 @@
 - **附录**
   - [术语中英对照](/books/software/appendix/glossary.md)
 
-- [下载 PDF](https://ai-crystal.github.io/Computer-Basics/output/v6-software.pdf ':ignore')
+- [下载 PDF](https://ai-crystal.github.io/Fundamentals-of-Computer/output/v6-software.pdf ':ignore')

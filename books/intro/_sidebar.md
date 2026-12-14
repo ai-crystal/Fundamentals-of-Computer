@@ -28,4 +28,4 @@
 - **附录**
   - [术语中英对照](/books/intro/appendix/glossary.md)
 
-- [下载 PDF](https://ai-crystal.github.io/Computer-Basics/output/v1-intro.pdf ':ignore')
+- [下载 PDF](https://ai-crystal.github.io/Fundamentals-of-Computer/output/v1-intro.pdf ':ignore')

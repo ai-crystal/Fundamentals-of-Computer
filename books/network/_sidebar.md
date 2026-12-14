@@ -26,4 +26,4 @@
 - **附录**
   - [术语中英对照](/books/network/appendix/glossary.md)
 
-- [下载 PDF](https://ai-crystal.github.io/Computer-Basics/output/v5-network.pdf ':ignore')
+- [下载 PDF](https://ai-crystal.github.io/Fundamentals-of-Computer/output/v5-network.pdf ':ignore')

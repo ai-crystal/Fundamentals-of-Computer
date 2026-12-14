@@ -8,7 +8,7 @@
 
 作者：Dr. Dezeming　·　2026
 
-**在线阅读**：[在线阅读站](https://ai-crystal.github.io/Computer-Basics/)　·　**仓库**：[GitHub 仓库](https://github.com/ai-crystal/Computer-Basics)
+**在线阅读**：[在线阅读站](https://ai-crystal.github.io/Fundamentals-of-Computer/)　·　**仓库**：[GitHub 仓库](https://github.com/ai-crystal/Fundamentals-of-Computer)
 
 ## 分册
 

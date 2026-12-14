@@ -13,7 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 BOOKS = ROOT / "books"
-SITE = "https://ai-crystal.github.io/Computer-Basics"
+SITE = "https://ai-crystal.github.io/Fundamentals-of-Computer"
 
 CN = "零一二三四五六七八九十"
 
