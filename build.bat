@@ -19,12 +19,24 @@ if errorlevel 1 (
     exit /b 1
 )
 
-if /i "%~1"=="site" goto site
+if /i "%~1"=="site" (
+    "%PY%" books\build\sitegen.py
+    goto done
+)
+
+echo [1/3] Updating site navigation ...
+"%PY%" books\build\sitegen.py
+if errorlevel 1 (
+    echo [ERROR] sitegen failed.
+    pause
+    exit /b 1
+)
+
 if "%~1"=="" (
-    echo [1/2] Building all six volumes ...
+    echo [2/3] Building all six volumes ...
     "%PY%" "%KIT%\build_all.py" --only compbasics --write --workers 3
 ) else (
-    echo [1/2] Building volume: %~1 ...
+    echo [2/3] Building volume: %~1 ...
     "%PY%" "%KIT%\build_all.py" --only compbasics --book %~1 --write
 )
 if errorlevel 1 (
@@ -33,15 +45,15 @@ if errorlevel 1 (
     exit /b 1
 )
 
-:site
-echo [2/2] Updating site navigation ...
-"%PY%" books\build\sitegen.py
+echo [3/3] Adding PDF metadata ...
+"%PY%" books\build\stamp_meta.py
 if errorlevel 1 (
-    echo [ERROR] sitegen failed.
+    echo [ERROR] PDF metadata step failed.
     pause
     exit /b 1
 )
 
+:done
 echo.
 echo Done. PDFs are in output\, site entry is index.html.
 pause
