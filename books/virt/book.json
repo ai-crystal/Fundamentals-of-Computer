@@ -1,0 +1,20 @@
+{
+ "title": "虚拟机与容器技术",
+ "subtitle": "一台变多台，多台变一台",
+ "series": "计算机基础",
+ "volume": "第四册　虚拟机与容器技术",
+ "volume_no": 4,
+ "author": "Dr. Dezeming",
+ "year": "2026",
+ "pdf": "v4-virt.pdf",
+ "accent": "#4a5b8c",
+ "tagline": "隔离出来的另一个世界",
+ "keywords": "虚拟机, 容器, Hypervisor, Docker, 云计算",
+ "blurb": [
+  "一台服务器上跑着几十个互不相识的租户，一台笔记本里同时开着 Windows 和 Linux，一份代码在你机器上能跑、到别人机器上也能跑。这些事的共同点，是把一台机器伪装成很多台。",
+  "这一册讲虚拟化：CPU、内存、设备分别怎么被骗过去，Hypervisor 在中间做什么，容器为什么更轻，云平台又是怎么把这些能力卖出去的。读完它，虚拟机、Docker、Kubernetes、云服务器这些词会落到同一张图上。"
+ ],
+ "subject": "计算机基础：虚拟机与容器技术",
+ "cover": "images/cover.jpg",
+ "edition": "2026 年第一版"
+}

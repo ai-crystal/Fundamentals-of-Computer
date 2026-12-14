@@ -1,0 +1,20 @@
+{
+ "title": "计算机网络",
+ "subtitle": "从一根网线到互联网",
+ "series": "计算机基础",
+ "volume": "第五册　计算机网络",
+ "volume_no": 5,
+ "author": "Dr. Dezeming",
+ "year": "2026",
+ "pdf": "v5-network.pdf",
+ "accent": "#1d6b8a",
+ "tagline": "信息如何跨过几千公里",
+ "keywords": "计算机网络, TCP/IP, HTTP, DNS, Wi-Fi, 网络安全",
+ "blurb": [
+  "打开一个网页，数据要穿过家里的路由器、运营商的光纤、几个机房，再从另一条路回来。整个过程不到一秒，中间没有任何人协调全局。",
+  "这一册从两台电脑连一根线讲起，沿着分层模型一路往上：电信号怎么变成帧，IP 怎么找到路，TCP 怎么保证不丢，DNS 怎么把名字变成地址，HTTPS 怎么防止别人偷看。最后落到家庭网络、网络诊断和常见攻击。"
+ ],
+ "subject": "计算机基础：计算机网络",
+ "cover": "images/cover.jpg",
+ "edition": "2026 年第一版"
+}
