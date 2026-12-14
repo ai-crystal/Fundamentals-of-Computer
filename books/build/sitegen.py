@@ -87,8 +87,8 @@ def write_book(book: Path) -> None:
         lines.extend([blurb, ""])
     lines.append("共 %d 章" % n)
     lines.append("")
-    lines.append("[从第 1 章开始](chapters/ch01.md)　·　<a href=\"%s/output/%s\" target=\"_blank\" "
-                 "rel=\"noopener\" data-router-ignore>下载本册 PDF</a>" % (SITE, meta["pdf"]))
+    lines.append("[从第 1 章开始](chapters/ch01.md)　·　<a href=\"../../output/%s\" target=\"_blank\" "
+                 "rel=\"noopener\" data-router-ignore>下载本册 PDF</a>" % meta["pdf"])
     lines.append("")
     lines.append("## 目录")
     lines.append("")
